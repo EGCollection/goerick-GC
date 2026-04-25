@@ -109,6 +109,9 @@ type Flags struct {
 	// GreenTeaGC enables the Green Tea GC implementation.
 	GreenTeaGC bool
 
+	// Ephemeral GC enables the GoErick Garbage Collection algorithm
+	EphemeralGC bool
+
 	// RandomizedHeapBase enables heap base address randomization on 64-bit
 	// platforms.
 	RandomizedHeapBase64 bool
